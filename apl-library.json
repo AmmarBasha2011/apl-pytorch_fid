@@ -1,20 +1,20 @@
 {
-  "name": "pytorch_fid",
-  "package": "pytorch-fid",
-  "version": "1.0.0",
-  "title": "مكتبة pytorch_fid — مكتبة pytorch_fid للغة APL للغة APL",
-  "description": "مكتبة pytorch_fid للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_fid.",
-  "entry": "pytorch_fid_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytorch-fid"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytorch_fid"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_fid"
+ "name": "pytorch_fid",
+ "package": "pytorch-fid",
+ "version": "1.0.0",
+ "title": "مكتبة pytorch_fid للغة APL",
+ "description": "مكتبة pytorch_fid للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_fid.",
+ "entry": "pytorch_fid_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytorch-fid"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytorch_fid"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_fid"
 }
